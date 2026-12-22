@@ -64,6 +64,37 @@
           align="center"
           alt="CommitScribble logo"
         />
+        &nbsp;Speakwell
+      </h3>
+      <p>
+        A developer productivity tool that analyzes code repositories,
+        generates README documentation, and updates only the sections
+        affected by code changes.
+      </p>
+      <sub>AI · TypeScript · Developer Tools</sub>
+      <br/><br/>
+      <a href="https://speakwelll.vercel.app/">
+        View Site ↗
+      </a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/vaibhav29-ed/speakwell">
+        Source Code ↗
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>
+        <img
+          src="commitscribble-logo.png"
+          width="36"
+          height="36"
+          align="center"
+          alt="CommitScribble logo"
+        />
         &nbsp;CommitScribble
       </h3>
       <p>
@@ -85,7 +116,7 @@
 </table>
 
 <p align="right">
-  <a href="https://vaibhavprofile-two.vercel.app/">
+  <a href="https://vaibhavsingh.live/">
     Explore more projects →
   </a>
 </p>
