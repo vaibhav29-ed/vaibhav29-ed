@@ -58,11 +58,11 @@
     <td width="100%" valign="top">
       <h3>
         <img
-          src="commitscribble-logo.png"
+          src="speakwell logo.png"
           width="36"
           height="36"
           align="center"
-          alt="CommitScribble logo"
+          alt="Speakwell logo"
         />
         &nbsp;Speakwell
       </h3>
