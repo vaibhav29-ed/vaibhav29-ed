@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="./banner3.png"
+    src="./Screenshot 2026-12-25 181304.png"
     width="100%"
     alt="Vaibhav Singh profile banner"
   />
